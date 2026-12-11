@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- functionerne -->
+    <!-- axios for http requests -->
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <!-- jquery for DOM manipulation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="script.js?v=3"></script>
+
+</head>
+
+<body onload="connectWebSocket()">
+
+    <h1> Find my pi </h1>
+
+    <input id="startButton" type="button" value="Start" onclick="startGame()">
+
+    <br>
+
+    <p id="distanceLine">Afstand til pi: <span id="distance">-</span></p>
+
+    <h2 id="winMessage" hidden>FUNDET</h2>
+
+    <div id="playAgainPrompt" hidden>
+        <p>Vil du spille igen?</p>
+        <button type="button" onclick="playAgain()">Start</button>
+        <button type="button" onclick="stopPlaying()">Afslut spil</button>
+    </div>
+</body>
+
+</html>
